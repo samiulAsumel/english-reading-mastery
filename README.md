@@ -124,3 +124,7 @@ or the site failed to build — never a hand-edited `dist/`.
 [MIT](./LICENSE) — see the `LICENSE` file. Course content (everything
 under `content/lessons/`) is original work; reuse it under the same
 license.
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
