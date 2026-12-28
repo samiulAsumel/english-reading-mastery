@@ -66,7 +66,7 @@ function footerHtml() {
         <a href="/speaking/">Speaking</a>
         <a href="/skills/">Skills</a>
       </nav>
-      <p>Designed &amp; developed by samiulAsumel · Built with Claude Code</p>
+      <p>&copy; <span>2026</span><script>document.currentScript.previousElementSibling.textContent=new Date().getFullYear()</script> · Designed &amp; developed by samiulAsumel · Built with Claude Code</p>
     </div>
   </footer>`;
 }
